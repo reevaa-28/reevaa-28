@@ -1,22 +1,180 @@
-# 💫 About Me:
-# Hi, I'm REEVA 👋<br><br>🎓 MCA Student (AI & Data Science Specialization)<br><br>💡 Passionate about Artificial Intelligence, Data Science, Machine Learning, Data Analytics, and solving real-world problems through data-driven solutions.<br><br>🔍 Currently exploring:<br><br>* Machine Learning<br>* Data Analytics<br>* Natural Language Processing (NLP)<br>* Python Development<br>* SQL & Database Management<br>* Power BI & Data Visualization<br><br>🚀 Building projects in AI, Data Science, Analytics, and Automation while continuously improving my problem-solving and software development skills.<br><br>📊 Interested in opportunities related to:<br><br>* Data Scientist<br>* Data Analyst<br>* Machine Learning Engineer<br>* AI Engineer<br>* Business Intelligence Analyst<br><br>🛠️ Tech Stack:<br>Python | SQL | Pandas | NumPy | Scikit-learn | Power BI | MySQL | Flask | Git | GitHub<br><br>📚 Currently learning:<br>Advanced Machine Learning, NLP, Data Engineering, and Data Analytics<br><br>🌱 Open to collaboration on AI, Data Science, Analytics, and Open-Source projects.<br><br>📫 Let's connect and build impactful solutions with data and AI.<br>
+<!--
+  COQUETTE TECH GIRL — GitHub Profile README
+  Replace the project repository placeholders and LinkedIn placeholder before publishing.
+-->
 
+<div align="center">
 
-## 🌐 Socials:
-[![Bluesky](https://img.shields.io/badge/bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=%23FFFFFF)](https://bsky.app/profile/reevaa-28) 
+  <img src="./assets/coquette-banner.svg" alt="Reeva — AI & Data Science" width="100%" />
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=reevaa-28&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=reevaa-28&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=reevaa-28&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <br/>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+  <a href="https://github.com/reevaa-28">
+    <img src="https://img.shields.io/badge/GitHub-reevaa--28-49352F?style=flat-square&logo=github&logoColor=FFF8F0" alt="GitHub profile" />
+  </a>
+  <img src="https://img.shields.io/badge/MCA-AI%20%26%20Data%20Science-E8AAB8?style=flat-square&labelColor=49352F" alt="MCA AI and Data Science" />
+  <img src="https://img.shields.io/badge/learning-in%20progress-D9A0AC?style=flat-square&labelColor=49352F" alt="Learning in progress" />
 
+  <br/><br/>
 
+  <a href="https://readme-typing-svg.demolab.com">
+    <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=21&duration=2800&pause=900&color=C58B83&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer+%E2%9C%BF;Data+Science+Enthusiast;Learning%2C+building+%26+creating+something+meaningful;Curious+today%2C+capable+tomorrow" alt="Animated introduction" />
+  </a>
 
+  <p>
+    <em>Curious mind. Creative heart. Building with data, code & a little sparkle.</em> ✧<br/><sub>♡ “Make it happen, one small step at a time.”</sub>
+  </p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-![Snake animation](https://github.com/reevaa-28/reevaa-28/blob/output/github-contribution-grid-snake.svg)
+  <p>
+    <a href="#about-me">About</a> ·
+    <a href="#currently-exploring">Learning</a> ·
+    <a href="#featured-projects">Projects</a> ·
+    <a href="#github-corner">GitHub</a> ·
+    <a href="#lets-connect">Connect</a>
+  </p>
+
+</div>
+
+---
+
+## ♡ About Me
+
+Hi, I'm **Reeva**! 🎀
+
+I'm an **MCA student specializing in Artificial Intelligence & Data Science**, passionate about using technology and data to understand problems and build useful solutions.
+
+- ✿ Interested in **Artificial Intelligence, Machine Learning, Data Science and Data Analytics**.
+- ✿ Exploring **Generative AI, AI Agents, NLP and Cloud Computing**.
+- ✿ Enjoy learning new technologies and turning ideas into practical projects.
+- ✿ Always experimenting, improving and growing — one project at a time.
+
+> *A little progress every day adds up to something beautiful.*
+
+## ✧ Currently Exploring
+
+<div align="center">
+
+| Area | Topics |
+|:---|:---|
+| ♡ AI & Machine Learning | Machine Learning · Generative AI · AI Agents |
+| ♡ Language & Data | NLP · Data Analytics · Data Engineering |
+| ♡ Development | Python · SQL · Flask |
+| ♡ Cloud & Insights | Cloud Computing · Power BI |
+
+</div>
+
+## ❀ Tech Stack
+
+<div align="center">
+
+**Languages & Databases**
+
+<img src="https://skillicons.dev/icons?i=python,mysql,sqlite&theme=light" alt="Python, MySQL and SQLite" />
+
+<br/>
+
+**Data, Machine Learning & Visualization**
+
+<img src="https://img.shields.io/badge/NumPy-FFF8F0?style=for-the-badge&logo=numpy&logoColor=49352F" alt="NumPy" />
+<img src="https://img.shields.io/badge/Pandas-FFF8F0?style=for-the-badge&logo=pandas&logoColor=49352F" alt="Pandas" />
+<img src="https://img.shields.io/badge/scikit--learn-FFF8F0?style=for-the-badge&logo=scikitlearn&logoColor=49352F" alt="Scikit-learn" />
+<img src="https://img.shields.io/badge/Power%20BI-FFF8F0?style=for-the-badge&logo=powerbi&logoColor=49352F" alt="Power BI" />
+<img src="https://img.shields.io/badge/Matplotlib-FFF8F0?style=for-the-badge&logo=python&logoColor=49352F" alt="Matplotlib" />
+
+<br/>
+
+**Tools & Development**
+
+<img src="https://skillicons.dev/icons?i=git,github,flask,vscode&theme=light" alt="Git, GitHub, Flask and VS Code" />
+
+</div>
+
+## ♡ Featured Projects
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌷 HydroMonitor AI</h3>
+      <p>Hydropower monitoring and predictive analytics, bringing together sensor-style readings, forecasting and anomaly insights in a dashboard.</p>
+      <p><strong>Focus:</strong> Python · Flask · SQLite · Machine Learning</p>
+      <p><a href="https://github.com/reevaa-28/REPLACE_WITH_HYDROMONITOR_REPO">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎀 General-Purpose AI Agent</h3>
+      <p>A Python-based AI assistant project exploring how an agent can respond to questions and help with information-seeking tasks.</p>
+      <p><strong>Focus:</strong> Python · Hugging Face · AI Agents</p>
+      <p><a href="https://github.com/reevaa-28/REPLACE_WITH_AI_AGENT_REPO">View repository ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌸 Supply Chain Control Tower</h3>
+      <p>A machine-learning-driven project focused on supply-chain delivery risk analysis and model-supported insights.</p>
+      <p><strong>Focus:</strong> Python · Machine Learning · Data Analysis · SHAP</p>
+      <p><a href="https://github.com/reevaa-28/REPLACE_WITH_SUPPLY_CHAIN_REPO">View repository ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✨ More projects coming</h3>
+      <p>I'm continuously learning and building. More experiments and practical projects will find their place here.</p>
+      <p><strong>Focus:</strong> Learn · Build · Improve</p>
+      <p><a href="https://github.com/reevaa-28?tab=repositories">Explore all repositories ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+## ✿ GitHub Corner
+
+<div align="center">
+
+  <!-- The streak card was loading in your preview. Keep this one for now. -->
+  <img height="165" src="https://streak-stats.demolab.com?user=reevaa-28&hide_border=true&background=FFF8F0&ring=C58B83&fire=E8AAB8&currStreakLabel=49352F&sideLabels=49352F&currStreakNum=49352F&sideNums=49352F&dates=8A7770" alt="GitHub contribution streak" />
+
+  <br/><br/>
+
+  <a href="https://github.com/reevaa-28?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20my%20repositories-49352F?style=for-the-badge&logo=github&logoColor=FFF8F0" alt="Explore repositories" />
+  </a>
+  <a href="https://github.com/reevaa-28?tab=stars">
+    <img src="https://img.shields.io/badge/My%20starred%20projects-C58B83?style=for-the-badge&logo=github&logoColor=FFF8F0" alt="Starred projects" />
+  </a>
+
+  <p><em>Want to see what I'm building? Visit my repositories for the latest projects and experiments.</em></p>
+
+</div>
+
+## ♡ Little Reminders
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=19&duration=3200&pause=1100&color=C58B83&center=true&vCenter=true&width=720&height=90&lines=Small+steps+every+day+create+big+changes.;Stay+curious.+Keep+creating.+Trust+your+journey.;Progress%2C+not+perfection.;She+believed+she+could%2C+so+she+learned+how." alt="Rotating motivational quotes" />
+
+  <br/>
+
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FFF8F0,50:F4C6D0,100:FFF8F0&height=3&section=header" width="72%" alt="Soft blush divider" />
+
+  <p><em>“The future belongs to those who keep learning and dare to build.”</em> ♡</p>
+
+</div>
+
+## ♡ Let's Connect
+
+<div align="center">
+
+<a href="https://github.com/reevaa-28">
+  <img src="https://img.shields.io/badge/GitHub-49352F?style=for-the-badge&logo=github&logoColor=FFF8F0" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_USERNAME/">
+  <img src="https://img.shields.io/badge/LinkedIn-C58B83?style=for-the-badge&logo=linkedin&logoColor=FFF8F0" alt="LinkedIn — replace URL" />
+</a>
+
+<br/><br/>
+
+<em>“Dream in ideas, build with curiosity, and let your work speak.”</em> ✿
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:F4C6D0,50:E8AAB8,100:FFF8F0&height=110&section=footer" width="100%" alt="Soft pink footer wave" />
+
+</div>
